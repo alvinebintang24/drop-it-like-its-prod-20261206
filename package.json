@@ -1,0 +1,1 @@
+{"description":"One line about dropping it like it's prod: it hit the floor, paged the on-call, and took down checkout.","license":"MIT","main":"main.ts","name":"drop-it-like-its-prod-oneline","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
